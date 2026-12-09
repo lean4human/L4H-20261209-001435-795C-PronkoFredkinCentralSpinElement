@@ -24,6 +24,30 @@
           "value": "这项分解把总自旋写成与生成的对称李代数交换的部分和由 Cartan 生成元给出的部分。"
         }
       },
+      "review": {
+        "boundary_cases": "The Fredkin interaction uses three consecutive sites, and Table 2 starts at N=3. For the algebraic extension to N=1 or 2 the central remainder is zero.",
+        "correspondence": {
+          "conclusion": "The charge-zero component is Cartan with dimension ceil(N/2) and admits a Cartan-basis decomposition of total spin with a nonzero remainder commuting with Σ⁺ and Σ⁻.",
+          "correspondence": "Boolean words index the full tensor basis. Counting up spins gives S^z=w−N/2, and a unique Pauli monomial contributes to each matrix entry with charge equal to output minus input up-count. The vanishing commutator with S^z imposes charge zero inside the complex Lie span.",
+          "definitions": "Section 2.1 gives the full tensor spin space and half-normalized total spin. Equation (3.1) gives the shifts. Section 4.2 uses h_i=[e_i,f_i] with opposite spin charges.",
+          "hypotheses": "All natural lengths N at least three, over the complex numbers, on the full spin-word space.",
+          "reviewer": "site-review-jmhDthjvu2-hUdNy5lRBXIzwGhVetAamELkSKmb5LtQ",
+          "scope": "The asserted basis has ceil(N/2) elements, as in (4.3). The charge-zero Cartan is identified inside the generated Lie algebra. Coefficients are allowed to depend on the basis. The coefficient formulas before Table 2 and the parity-dependent classification have distinct targets.",
+          "source_statement": "Conjecture 4, arXiv:2507.18291v2 §4.3, asks for a nontrivial p=S^z−∑α_i h_i commuting with both generators. The PDF labels this (4.3) on page 11 and the HTML labels it (4.10). https://arxiv.org/html/2507.18291v2#Thmconjecture4"
+        },
+        "dependencies": "Frozen Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+        "domains": "All natural lengths N at least three, over the complex numbers, on the full spin-word space.",
+        "evidence": {
+          "audit_sha256": "f8c279740bffbbd1bf54621d7cc8faa2351fd06d41191cef5da41c2717ef1a3b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "10f4e19547115004eea3d405f6aafa2c9b82b660bf915162335f2c1b439f25da"
+        },
+        "nonvacuity": "The shifts act nontrivially between adjacent weights. For N at least three the difference of two distinct one-up words has remainder eigenvalue 1−N/2, which is nonzero.",
+        "preparer": "site-publication-c77e64a63456c88ab54b468f5d086718c0c7a163",
+        "reviewer": "site-review-jmhDthjvu2-hUdNy5lRBXIzwGhVetAamELkSKmb5LtQ",
+        "source_sha256": "91d5aca6ab884cc3d13df72ba50d6309e98347a16ef815e946ae973da853099b",
+        "target_digest": "f96594e791549b2461d23303b523f3d4ca16c0c6f24f54272bba3065b1c8597a"
+      },
       "source": {
         "authors": [
           "Andrei G. Pronko"
@@ -34,7 +58,7 @@
         "revision": "c77e64a63456c88ab54b468f5d086718c0c7a163",
         "sha256": "91d5aca6ab884cc3d13df72ba50d6309e98347a16ef815e946ae973da853099b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f96594e791549b2461d23303b523f3d4ca16c0c6f24f54272bba3065b1c8597a"
     }
   }
