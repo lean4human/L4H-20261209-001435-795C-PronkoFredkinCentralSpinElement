@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The Fredkin interaction uses three consecutive sites, and Table 2 starts at N=3. For the algebraic extension to N=1 or 2 the central remainder is zero.",
+      "clause": "chain-domain",
+      "conclusion": "Endomorphisms of the complex coordinate space represent operators on the tensor spin basis.",
+      "definitions": "Each spin word has one up or down choice at each of the N sites.",
+      "dependencies": "Frozen Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Section 2.1 specifies the full tensor product and the periodic three-site interaction.",
+      "nonvacuity": "The shifts act nontrivially between adjacent weights. For N at least three the difference of two distinct one-up words has remainder eigenvalue 1−N/2, which is nonzero.",
+      "quantifiers": "All natural lengths N at least three, over the complex numbers, on the full spin-word space.",
+      "scope_and_credit": "Andrei G. Pronko posed Conjecture 4 in 2025. The fixed arXiv v2 paper gives finite examples for lengths 3–10 in Table 2. The separate general written construction was checked in this review.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The Fredkin interaction uses three consecutive sites, and Table 2 starts at N=3. For the algebraic extension to N=1 or 2 the central remainder is zero.",
+      "clause": "total-spin",
+      "conclusion": "On a word of weight w the total-spin eigenvalue is w−N/2.",
+      "definitions": "The sigma-z eigenvalues are +1 on up and −1 on down.",
+      "dependencies": "Frozen Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Section 2.1 chooses the half-normalization.",
+      "nonvacuity": "The shifts act nontrivially between adjacent weights. For N at least three the difference of two distinct one-up words has remainder eigenvalue 1−N/2, which is nonzero.",
+      "quantifiers": "One total-spin operator for each admitted N.",
+      "scope_and_credit": "Andrei G. Pronko posed Conjecture 4 in 2025. The fixed arXiv v2 paper gives finite examples for lengths 3–10 in Table 2. The separate general written construction was checked in this review.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The Fredkin interaction uses three consecutive sites, and Table 2 starts at N=3. For the algebraic extension to N=1 or 2 the central remainder is zero.",
+      "clause": "raising-and-lowering",
+      "conclusion": "Rows index output words, so the plus generator increases up-count by one.",
+      "definitions": "For each entry the unique nonvanishing product of local operators has the indicated coefficient one.",
+      "dependencies": "Frozen Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Theorem 2 (3.1) sums all local choices of the prescribed total charge.",
+      "nonvacuity": "The shifts act nontrivially between adjacent weights. For N at least three the difference of two distinct one-up words has remainder eigenvalue 1−N/2, which is nonzero.",
+      "quantifiers": "All input-output spin words, with charge +1 or −1 for the two generators.",
+      "scope_and_credit": "Andrei G. Pronko posed Conjecture 4 in 2025. The fixed arXiv v2 paper gives finite examples for lengths 3–10 in Table 2. The separate general written construction was checked in this review.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The Fredkin interaction uses three consecutive sites, and Table 2 starts at N=3. For the algebraic extension to N=1 or 2 the central remainder is zero.",
+      "clause": "generated-cartan",
+      "conclusion": "The degree-zero subalgebra is nilpotent and self-normalizing, with the rank used in the paper.",
+      "definitions": "The Lie span is generated over ℂ by the two shifts. Charge zero means commuting with S^z.",
+      "dependencies": "Frozen Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Section 4.2 constructs Cartan elements by bracketing terms with opposite charges, and (4.3) uses ceil(N/2) basis elements.",
+      "nonvacuity": "The shifts act nontrivially between adjacent weights. For N at least three the difference of two distinct one-up words has remainder eigenvalue 1−N/2, which is nonzero.",
+      "quantifiers": "For each N, the Cartan property and existence of a basis of size ceil(N/2).",
+      "scope_and_credit": "Andrei G. Pronko posed Conjecture 4 in 2025. The fixed arXiv v2 paper gives finite examples for lengths 3–10 in Table 2. The separate general written construction was checked in this review.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The Fredkin interaction uses three consecutive sites, and Table 2 starts at N=3. For the algebraic extension to N=1 or 2 the central remainder is zero.",
+      "clause": "central-remainder",
+      "conclusion": "The commutator derivation then vanishes on the whole generated Lie algebra.",
+      "definitions": "The operator p is S^z minus the linear combination in (4.3).",
+      "dependencies": "Frozen Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Section 4.3 states that p is nontrivial and commutes with both generating shifts.",
+      "nonvacuity": "The shifts act nontrivially between adjacent weights. For N at least three the difference of two distinct one-up words has remainder eigenvalue 1−N/2, which is nonzero.",
+      "quantifiers": "For each N and the exhibited Cartan basis there is a family of complex coefficients.",
+      "scope_and_credit": "Andrei G. Pronko posed Conjecture 4 in 2025. The fixed arXiv v2 paper gives finite examples for lengths 3–10 in Table 2. The separate general written construction was checked in this review.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "10f4e19547115004eea3d405f6aafa2c9b82b660bf915162335f2c1b439f25da",
+  "repository": "lean4human/L4H-20261209-001435-795C-PronkoFredkinCentralSpinElement",
+  "reviewer_operation": "site-review-jmhDthjvu2-hUdNy5lRBXIzwGhVetAamELkSKmb5LtQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Conjecture 4, arXiv:2507.18291v2 §4.3, asks for a nontrivial p=S^z−∑α_i h_i commuting with both generators. The PDF labels this (4.3) on page 11 and the HTML labels it (4.10). https://arxiv.org/html/2507.18291v2#Thmconjecture4 Boolean words index the full tensor basis. Counting up spins gives S^z=w−N/2, and a unique Pauli monomial contributes to each matrix entry with charge equal to output minus input up-count. The vanishing commutator with S^z imposes charge zero inside the complex Lie span. The Cartan operators in §4.2 have spin degree zero. The reflected shift pairs give independent diagonal commutators. Their span is the full charge-zero Cartan and has dimension ceil(N/2). Changing its basis changes the coordinates and preserves the operator. The verified written construction gives a nonscalar remainder outside the generated algebra, as witnessed on the difference of two weight-one words. The Fredkin interaction uses three consecutive sites, and Table 2 starts at N=3. For the algebraic extension to N=1 or 2 the central remainder is zero. Andrei G. Pronko posed Conjecture 4 in 2025. The fixed arXiv v2 paper gives finite examples for lengths 3–10 in Table 2. The separate general written construction was checked in this review.",
+  "source_digest": "91d5aca6ab884cc3d13df72ba50d6309e98347a16ef815e946ae973da853099b",
+  "target_id": "proposition"
+}
